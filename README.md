@@ -1,5 +1,7 @@
 # Web-Based Complaint and Issue Management System
 
+This is a complaint system MVP.
+
 MCA internship project using React, Node.js, Express, MongoDB and Mongoose.
 
 ## Run the local demonstration on Windows
